@@ -25,7 +25,6 @@ void addTask(vector<Task>& tasks, int& nextId) {
     tasks.push_back({nextId, taskName, false});
 
     cout << "Task added successfully!" << endl;
-
     nextId++;
 }
 
@@ -78,6 +77,27 @@ void deleteTask(vector<Task>& tasks) {
     cout << "Task not found!" << endl;
 }
 
+// Function to view all tasks
+void viewTasks(const vector<Task>& tasks) {
+    if (tasks.empty()) {
+        cout << "No tasks available!" << endl;
+        return;
+    }
+
+    cout << "\n===== All Tasks =====" << endl;
+
+    for (int i = 0; i < tasks.size(); i++) {
+        cout << "Task ID: " << tasks[i].id << endl;
+        cout << "Task Name: " << tasks[i].name << endl;
+
+        cout << "Status: "
+             << (tasks[i].completed ? "Completed" : "Not Completed")
+             << endl;
+
+        cout << "--------------------" << endl;
+    }
+}
+
 // Function to search for a task
 void searchTask(vector<Task>& tasks) {
     string searchName;
@@ -113,6 +133,8 @@ int main() {
     addTask(tasks, nextId);
 
     editTask(tasks);
+
+    viewTasks(tasks);
 
     searchTask(tasks);
 
