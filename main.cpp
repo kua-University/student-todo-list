@@ -125,20 +125,58 @@ void searchTask(vector<Task>& tasks) {
     }
 }
 
+// Function to mark a task as completed
+void markTaskAsCompleted(vector<Task>& tasks, int taskId) {
+    for (int i = 0; i < tasks.size(); i++) {
+
+        if (tasks[i].id == taskId) {
+
+            if (tasks[i].completed == true) {
+                cout << "This task is already completed." << endl;
+            }
+            else {
+                tasks[i].completed = true;
+                cout << "Task marked as completed successfully!" << endl;
+            }
+
+            return;
+        }
+    }
+
+    cout << "Task not found. Please enter a valid task ID." << endl;
+}
+
 // Main function
 int main() {
     vector<Task> tasks;
     int nextId = 1;
+    int taskId;
 
+    // Add a task
     addTask(tasks, nextId);
 
+    // Edit a task
     editTask(tasks);
 
+    // Mark a task as completed
+    cout << "\nEnter the ID of the task to mark as completed: ";
+    cin >> taskId;
+    cin.ignore();
+
+    markTaskAsCompleted(tasks, taskId);
+
+    // View all tasks
     viewTasks(tasks);
 
+    // Search for a task
     searchTask(tasks);
 
+    // Delete a task
     deleteTask(tasks);
+
+    // Display final task list
+    cout << "\n===== Final Task List =====" << endl;
+    viewTasks(tasks);
 
     return 0;
 }
