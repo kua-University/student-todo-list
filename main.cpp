@@ -78,6 +78,33 @@ void deleteTask(vector<Task>& tasks) {
     cout << "Task not found!" << endl;
 }
 
+// Function to search for a task
+void searchTask(vector<Task>& tasks) {
+    string searchName;
+    bool found = false;
+
+    cout << "Enter the task name to search: ";
+    getline(cin, searchName);
+
+    for (int i = 0; i < tasks.size(); i++) {
+        if (tasks[i].name.find(searchName) != string::npos) {
+            cout << "\nTask found!" << endl;
+            cout << "Task ID: " << tasks[i].id << endl;
+            cout << "Task Name: " << tasks[i].name << endl;
+
+            cout << "Status: "
+                 << (tasks[i].completed ? "Completed" : "Not Completed")
+                 << endl;
+
+            found = true;
+        }
+    }
+
+    if (!found) {
+        cout << "Task not found!" << endl;
+    }
+}
+
 // Main function
 int main() {
     vector<Task> tasks;
@@ -86,6 +113,8 @@ int main() {
     addTask(tasks, nextId);
 
     editTask(tasks);
+
+    searchTask(tasks);
 
     deleteTask(tasks);
 
