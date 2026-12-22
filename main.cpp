@@ -59,6 +59,25 @@ void editTask(vector<Task>& tasks) {
     cout << "Task not found!" << endl;
 }
 
+// Function to delete a task
+void deleteTask(vector<Task>& tasks) {
+    int taskId;
+
+    cout << "Enter the ID of the task you want to delete: ";
+    cin >> taskId;
+
+    for (int i = 0; i < tasks.size(); i++) {
+        if (tasks[i].id == taskId) {
+            tasks.erase(tasks.begin() + i);
+
+            cout << "Task deleted successfully!" << endl;
+            return;
+        }
+    }
+
+    cout << "Task not found!" << endl;
+}
+
 // Main function
 int main() {
     vector<Task> tasks;
@@ -67,6 +86,8 @@ int main() {
     addTask(tasks, nextId);
 
     editTask(tasks);
+
+    deleteTask(tasks);
 
     return 0;
 }
