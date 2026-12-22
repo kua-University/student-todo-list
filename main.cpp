@@ -1,0 +1,72 @@
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+// Structure to store task information
+struct Task {
+    int id;
+    string name;
+    bool completed;
+};
+
+// Function to add a task
+void addTask(vector<Task>& tasks, int& nextId) {
+    string taskName;
+
+    cout << "Enter task name: ";
+    getline(cin, taskName);
+
+    if (taskName.empty()) {
+        cout << "Task name cannot be empty!" << endl;
+        return;
+    }
+
+    tasks.push_back({nextId, taskName, false});
+
+    cout << "Task added successfully!" << endl;
+
+    nextId++;
+}
+
+// Function to edit a task
+void editTask(vector<Task>& tasks) {
+    int taskId;
+
+    cout << "Enter the ID of the task you want to edit: ";
+    cin >> taskId;
+    cin.ignore();
+
+    for (int i = 0; i < tasks.size(); i++) {
+        if (tasks[i].id == taskId) {
+            string newName;
+
+            cout << "Enter the new task name: ";
+            getline(cin, newName);
+
+            if (newName.empty()) {
+                cout << "Task name cannot be empty!" << endl;
+                return;
+            }
+
+            tasks[i].name = newName;
+
+            cout << "Task updated successfully!" << endl;
+            return;
+        }
+    }
+
+    cout << "Task not found!" << endl;
+}
+
+// Main function
+int main() {
+    vector<Task> tasks;
+    int nextId = 1;
+
+    addTask(tasks, nextId);
+
+    editTask(tasks);
+
+    return 0;
+}
