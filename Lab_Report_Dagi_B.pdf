@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1929 >>
+stream
+BT /F2 22 Tf 1 0 0 1 54 738 Tm (Individual Lab Report) Tj ET
+BT /F2 13 Tf 1 0 0 1 54 697 Tm (Project) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 678 Tm (Student To-Do List) Tj ET
+BT /F2 13 Tf 1 0 0 1 54 646 Tm (My Role) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 627 Tm (I was Member 4, a developer in Team 2. My assigned task was Edit Tasks.) Tj ET
+BT /F2 13 Tf 1 0 0 1 54 595 Tm (Lab 1 - Git and GitHub) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 576 Tm (Our group planned to use separate branches for each feature and pull requests to combine) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 561 Tm (the code.) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 541 Tm (One challenge was making sure everyone's code could work together. We discussed using) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 526 Tm (the same Task structure and variable names.) Tj ET
+BT /F2 13 Tf 1 0 0 1 54 494 Tm (Lab 2 - Software Development) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 475 Tm (Our project uses C++ to make a Student To-Do List.) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 455 Tm (My feature was editing tasks. The idea is to find a task by its ID and change its name.) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 435 Tm (One challenge was making sure editing a task would not change its ID or completion status.) Tj ET
+BT /F2 13 Tf 1 0 0 1 54 403 Tm (Lab 3 - Agile) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 384 Tm (Our group has five members. We divided the features between us.) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 364 Tm (My task was Edit Tasks. The other members were assigned adding, viewing, deleting and) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 349 Tm (marking tasks as completed.) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 329 Tm (We planned to use a GitHub project board to track our progress.) Tj ET
+BT /F2 13 Tf 1 0 0 1 54 297 Tm (Conclusion) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 278 Tm (This project helped me understand how GitHub, C++ and Agile can work together. Sharing) Tj ET
+BT /F1 11 Tf 1 0 0 1 54 263 Tm (the same code structure and dividing tasks clearly can make teamwork easier.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2376
+%%EOF
