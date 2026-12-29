@@ -51,3 +51,8 @@ The team uses:
 - Feature branches for developing individual features.
 - Pull Requests for reviewing and merging code.
 - GitHub Projects for tracking sprint progress.
+
+
+## 8. Individual Lab Repositories
+
+- [Dagi B - Individual lab exercises](https://github.com/kua-University/software-engineering-indvidual-Dagm-)
